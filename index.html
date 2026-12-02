@@ -264,6 +264,8 @@
     }
     .pub-data { flex: 1; }
     .pub-title { font-size: 1.1rem; font-weight: 700; color: var(--primary); line-height: 1.4; margin-bottom: 0.5rem; }
+    .pub-title a { color: inherit; text-decoration: none; }
+    .pub-title a:hover { text-decoration: underline; text-underline-offset: 3px; }
     .pub-authors { font-size: 0.95rem; color: var(--text-main); margin-bottom: 0.5rem; }
     .pub-meta { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
     .badge-conf { font-size: 0.75rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; }
@@ -316,8 +318,10 @@
       <div class="social-row">
         <!-- <a href="https://scholar.google.com/citations?user=n-OTCygAAAAJ&hl=ko&authuser=3" class="social-btn" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a> -->
         <a href="https://github.com/hyewon1024" class="social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
-        <a href="www.linkedin.com/in/혜원-최-b040aa262" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://www.linkedin.com/in/혜원-최-b040aa262" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
         <a href="mailto:chw110825@kaist.ac.kr" class="social-btn" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <!-- TODO: replace # with CV link -->
+        <a href="#" class="social-btn" aria-label="CV" title="CV" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-lines"></i></a>
       </div>
     </header>
 
@@ -364,7 +368,7 @@
           <div class="pub-data">
       
             <div class="pub-title">
-              Mitigating Overgeneralization in RND via Spectral Target Design
+              <a href="https://arxiv.org/abs/2611.33850" target="_blank" rel="noopener noreferrer">Mitigating Overgeneralization in RND via Spectral Target Design</a>
             </div>
       
             <div class="pub-authors">
